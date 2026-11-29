@@ -1,0 +1,188 @@
+/* Jhut AI design system: Sahosh shape language + pitch-video colours.
+   VOICE: confident, warm, practical. IDEA: a jhut yard's sample tag and bale label.
+   Every card is an outlined tag with a hard offset shadow. No gradients, no glass. */
+:root{color-scheme:light;
+  --paper:#efe7d8;--card:#f7f1e6;--ink:#17150f;--mute:#5f5a4d;
+  --forest:#0e563b;--leaf:#13895c;--amber:#f2a516;
+  --butter:#f8e7ba;--sand:#e3d2b0;--clay:#f5d9cc;--pine:#cfe0d4;
+  --sh:4px 4px 0 var(--ink);--sh7:7px 7px 0 var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Fraunces,"Noto Serif Bengali",serif;margin:0;line-height:1.08;text-wrap:balance}
+p{margin:0 0 12px}
+a{color:inherit}
+.bnh{font-family:"Noto Serif Bengali",serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.small{font-size:14px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.box{background:var(--card);border:2px solid var(--ink);border-radius:18px;box-shadow:var(--sh)}
+.pad{padding:18px}
+.btn{font:700 16px/1 "Hind Siliguri",sans-serif;min-height:46px;padding:12px 20px;border:2px solid var(--ink);border-radius:999px;background:var(--amber);color:var(--ink);box-shadow:var(--sh);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;white-space:nowrap}
+.btn.alt{background:var(--card)}
+.btn.green{background:var(--leaf);color:#fff}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.btn:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,label.btn:focus-within,[tabindex]:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.chip{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;font-size:13px;font-weight:600;background:var(--card);white-space:nowrap;line-height:1.6}
+.chip.warn{background:var(--butter)}.chip.ok{background:var(--pine)}.chip.dark{background:var(--ink);color:var(--butter)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=number],input[type=text],select{font:600 16px "Hind Siliguri",sans-serif;min-height:44px;padding:6px 12px;border:2px solid var(--ink);border-radius:12px;background:var(--card);color:var(--ink);width:100%}
+select{border-radius:999px;width:auto}
+label.f{display:grid;gap:4px;font-size:14px;font-weight:600}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:800 23px Fraunces,serif;text-decoration:none;flex:none}
+.mark{width:38px;height:38px;border:2px solid var(--ink);border-radius:10px;box-shadow:3px 3px 0 var(--ink);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.mark i:nth-child(1){background:#efe9da}.mark i:nth-child(2){background:#3c5a8a}.mark i:nth-child(3){background:#d0563b}.mark i:nth-child(4){background:var(--forest)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:6px 12px;border:2px solid transparent;border-radius:999px}
+.nav a:hover{border-color:var(--ink)}
+.nav a.on{background:var(--ink);color:var(--butter)}
+#modelChip{flex:none}
+
+/* views */
+.view{display:none;padding:clamp(24px,4vw,44px) 0 0}
+.view.on{display:block}
+section{margin-top:clamp(40px,6vw,72px)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.sh h2{font-size:clamp(30px,3.6vw,42px);font-weight:800}
+.sh .bnh{font-size:19px;color:var(--mute);margin-top:6px}
+.lead{font-size:19px;max-width:62ch}
+
+/* hero */
+.hero{background:var(--forest);color:#fff8ea;border:2px solid var(--ink);border-radius:24px;box-shadow:var(--sh7);padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);font-weight:800}
+.hero .bnh{font-size:clamp(22px,2.6vw,30px);margin:12px 0 16px;color:var(--butter)}
+.hero p{max-width:52ch;color:#e3eee6}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.stat{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:16px;box-shadow:var(--sh);padding:12px 14px}
+.stat b{display:block;font:800 clamp(18px,2vw,26px)/1.15 Fraunces,serif}
+.stat span{font-size:14px;color:var(--mute)}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bin{border:2px solid var(--ink);border-radius:16px;box-shadow:var(--sh);aspect-ratio:1/1.05;padding:10px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.bin .n{font:800 30px/1 Fraunces,serif}
+.bin .l{font-size:13px;font-weight:700;line-height:1.25;position:relative;z-index:1}
+.bin::after{content:"";position:absolute;inset:auto -10% -30% -10%;height:55%;background:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 6px,transparent 6px 12px)}
+
+/* generic grids */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.price{padding:22px}
+.price b{display:block;font:900 clamp(40px,5vw,64px)/1 Fraunces,serif;margin:6px 0}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{padding:16px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border:2px solid var(--ink);border-radius:50%;background:var(--amber);font:800 17px Fraunces,serif;margin-bottom:10px}
+.step h3{font-size:19px;margin-bottom:4px}
+.step p{font-size:14px;color:var(--mute);margin:0}
+.eco{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:stretch}
+.eco .node{padding:16px;margin:0 14px;position:relative}
+.eco .node:not(:last-child)::after{content:"→";position:absolute;right:-26px;top:50%;transform:translateY(-50%);font:800 24px Fraunces,serif}
+.eco .node h3{font-size:19px;margin:6px 0 4px}
+.eco .node p{font-size:14px;margin:0;color:var(--mute)}
+
+/* scan station */
+.scan{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:24px;align-items:start}
+.cam{position:relative;border:2px solid var(--ink);border-radius:16px;overflow:hidden;aspect-ratio:1/1;background:#cfccc3}
+.cam canvas,.cam video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.cam video{visibility:hidden}
+.cam .lab{position:absolute;left:10px;top:10px;z-index:2}
+.cam .scale{position:absolute;right:10px;bottom:10px;z-index:2;font:700 15px ui-monospace,monospace;background:var(--ink);color:var(--butter);padding:4px 10px;border-radius:999px}
+.sweep{position:absolute;left:0;right:0;height:4px;background:var(--amber);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);display:none;z-index:2}
+.scanning .sweep{display:block;animation:sw .8s ease-in-out infinite alternate}
+@keyframes sw{from{top:5%}to{top:93%}}
+.tray{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}
+.tray canvas{width:100%;aspect-ratio:1/1;border:2px solid var(--ink);border-radius:10px;cursor:pointer;display:block;box-shadow:2px 2px 0 var(--ink)}
+.tray canvas:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.pipe{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.pipe span{border:2px solid var(--ink);border-radius:999px;padding:1px 10px;font-size:13px;font-weight:600;background:var(--card)}
+.pipe span.on{background:var(--leaf);color:#fff}
+.empty{text-align:center;padding:70px 10px;color:var(--mute)}
+.verdict{border:2px solid var(--ink);border-radius:18px;box-shadow:var(--sh7);padding:16px 18px;display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.verdict .num{font:900 54px/1 Fraunces,serif;min-width:72px;text-align:center;background:rgba(255,255,255,.22);border:2px solid currentColor;border-radius:14px;padding:6px}
+.verdict .vbn{font:800 24px/1.3 "Noto Serif Bengali",serif}
+.verdict .ven{font-size:15px;opacity:.9}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{border:2px solid var(--ink);border-radius:16px;padding:12px 14px;background:var(--card)}
+.tile h3{font:700 14px "Hind Siliguri",sans-serif;color:var(--mute);margin-bottom:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.big{font:800 24px/1.15 Fraunces,serif}
+.bar{display:grid;grid-template-columns:minmax(0,96px) minmax(0,1fr) 44px;gap:8px;align-items:center;font-size:14px;margin-top:6px}
+.bar .t{height:12px;border:2px solid var(--ink);border-radius:999px;background:var(--card);overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--leaf);transition:width .4s}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.sw{width:40px;height:40px;border:2px solid var(--ink);border-radius:10px;flex:none}
+.flag{margin-top:14px;border:2px solid var(--ink);border-radius:14px;padding:10px 12px;background:var(--butter)}
+.why{margin-top:12px;font-size:14px;color:var(--mute)}
+
+/* batch / tables */
+.kpi{padding:16px}
+.kpi span{font-size:14px;color:var(--mute)}
+.kpi b{display:block;font:800 clamp(24px,2.8vw,34px)/1.1 Fraunces,serif;white-space:nowrap}
+.k2{background:var(--butter)}.k3{background:var(--amber)}.k4{background:var(--pine)}.k5{background:var(--clay)}
+.tablebox{padding:6px 16px 12px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 6px;border-bottom:2px dashed var(--sand);white-space:nowrap}
+th{font-size:13px;color:var(--mute)}
+.wrapt td{white-space:normal;vertical-align:top}.wrapt td:first-child{color:var(--mute);width:28%}
+td.r,th.r{text-align:right}
+td img{width:34px;height:34px;border:2px solid var(--ink);border-radius:8px;display:block}
+.tag{display:inline-block;border:2px solid var(--ink);border-radius:8px;padding:0 8px;font-weight:700}
+.summary{font:500 19px/1.8 "Hind Siliguri",sans-serif;background:var(--butter);border:2px solid var(--ink);border-radius:16px;padding:16px 18px}
+
+/* passport */
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:24px;padding:22px;background:var(--card);border:2px solid var(--ink);border-radius:20px;box-shadow:var(--sh7)}
+.pass dl{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 12px;margin:14px 0 0}
+.pass dt{color:var(--mute)}.pass dd{margin:0;font-weight:700}
+.qr{border:2px solid var(--ink);border-radius:16px;background:#fff;padding:14px;text-align:center;box-shadow:var(--sh)}
+.qr .q{display:flex;justify-content:center}
+.qr img,.qr canvas{width:100%!important;height:auto!important;image-rendering:pixelated}
+
+/* market */
+.lot{padding:16px;display:grid;gap:10px}
+.lot .hd{display:flex;gap:12px;align-items:center}
+.lot .sw{width:54px;height:54px}
+.lot h3{font-size:21px}
+.lot .pr{font:800 26px/1 Fraunces,serif}
+.fig{position:relative;min-height:280px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* business */
+.tier{padding:20px;display:grid;gap:8px;align-content:start}
+.tier .amt{font:900 34px/1 Fraunces,serif}
+.tier.hl{background:var(--butter);box-shadow:var(--sh7)}
+.tier ul,.list{margin:0;padding-left:20px}
+.tier li,.list li{margin:4px 0}
+.cmp td:first-child{font-weight:700}
+.yes{color:var(--leaf);font-weight:800}.no{color:#b0473a;font-weight:800}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.road .box{padding:16px}
+.road .when{font:800 15px Fraunces,serif;color:var(--forest)}
+.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.person{padding:16px;text-align:center}
+.person .av{width:64px;height:64px;border:2px solid var(--ink);border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font:800 24px Fraunces,serif;background:var(--pine)}
+.person.nrb .av{background:var(--butter);border-style:dashed}
+.ask{background:var(--forest);color:#fff8ea;border:2px solid var(--ink);border-radius:22px;box-shadow:var(--sh7);padding:clamp(22px,4vw,40px)}
+.ask h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+
+/* model card */
+.cm{display:grid;gap:3px;font-size:13px}
+.cm div{display:grid;place-items:center;border-radius:6px;min-height:38px;font-weight:700}
+.cm .h{background:none;font-weight:600;color:var(--mute);min-height:0;padding:2px}
+.arch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
+.arch .box{padding:14px;font-size:14px}
+.arch h4{font-size:17px;margin-bottom:4px}
+.arch .t2{border-style:dashed}
+
+footer{margin:clamp(48px,6vw,80px) 0 30px;padding:16px 18px;font-size:14px;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,160%);background:var(--ink);color:var(--butter);padding:10px 18px;border-radius:999px;font-weight:600;transition:transform .25s,visibility .25s;z-index:40;max-width:90vw;text-align:center;visibility:hidden}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.arch{grid-template-columns:repeat(2,minmax(0,1fr))}.team{grid-template-columns:repeat(3,minmax(0,1fr))}.eco{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.eco .node::after{display:none}}
+@media(max-width:900px){.hero,.scan,.pass,.g2{grid-template-columns:minmax(0,1fr)}.g4,.road{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.stats,.tiles,.g4,.road,.steps,.arch,.eco{grid-template-columns:minmax(0,1fr)}.team{grid-template-columns:repeat(2,minmax(0,1fr))}#modelChip{display:none}.pass dl{grid-template-columns:minmax(0,1fr)}.pass dt{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){.scanning .sweep{animation:none;top:50%}.btn,.tray canvas,.bar .t i,.toast{transition:none}}
+@media print{.top,.no-print,footer{display:none}body{background:#fff}}

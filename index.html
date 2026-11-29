@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhut AI · garment waste sorting</title>
+<meta name="description" content="Jhut AI: a phone camera that sorts garment waste (ঝুট) by fabric and colour, so the same waste sells for up to 2.5× more and stays in local recycling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..900&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home"><span class="mark"><i></i><i></i><i></i><i></i></span>Jhut AI</a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#scan">Scan station</a><a href="#batch">Batch</a><a href="#market">Marketplace</a><a href="#impact">Impact</a><a href="#business">Business</a><a href="#model">AI &amp; ethics</a>
+    </nav>
+    <span class="chip" id="modelChip">Model: loading…</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================= HOME ================= -->
+<div class="view" id="v-home">
+  <div class="hero">
+    <div>
+      <h1>Same waste. Up to 2.5× the price.</h1>
+      <div class="bnh">একই ঝুট। দাম আড়াই গুণ পর্যন্ত।</div>
+      <p>Jhut AI turns a phone into a sorting station. A camera sorts garment cutting waste by fabric and colour in about a second, then turns every batch into a traceable record that recyclers and EU-linked buyers trust.</p>
+      <div class="row"><a class="btn" href="#scan">Try the scan station →</a><a class="btn alt" href="#business">See the business</a></div>
+      <div class="stats">
+        <div class="stat"><b>~600k t</b><span>ঝুট produced a year in Bangladesh</span></div>
+        <div class="stat"><b>$235 → $600</b><span>per tonne, mixed → sorted white cotton</span></div>
+        <div class="stat"><b>~70%</b><span>of sorters are women</span></div>
+      </div>
+    </div>
+    <div class="bins" id="heroBins" aria-label="The six sorting bins"></div>
+  </div>
+
+  <section>
+    <div class="sh"><div><h2>The only difference is sorting</h2><div class="bnh">পার্থক্য শুধু বাছাইয়ে</div></div></div>
+    <div class="g2">
+      <div class="box price"><span class="small">Sold mixed, sorted by hand and eye</span><b>$235</b><span>per tonne. Downcycled into mattress and pillow filling, or exported cheap.</span></div>
+      <div class="box price" style="background:var(--amber)"><span>Sorted white cotton</span><b>$600</b><span>per tonne. Spinning mills and recyclers pay for consistent, verified grades.</span></div>
+    </div>
+    <p class="note" style="margin-top:12px">Bangladesh measured 577,000 t of post-industrial textile waste in 2019 (Circular Fashion Partnership / BGMEA). Local recycling could be worth around $700M a year (SWITCH2CE). Prices are indicative (CPD, The Financial Express).</p>
+  </section>
+
+  <section>
+    <div class="sh"><div><h2>How it works</h2><div class="bnh">কীভাবে কাজ করে</div></div></div>
+    <div class="steps">
+      <div class="box step"><h3>Place</h3><p>A worker puts a scrap under the phone camera at the sorting table.</p></div>
+      <div class="box step"><h3>See colour</h3><p>Pixel analysis reads colour and purity. No training needed.</p></div>
+      <div class="box step"><h3>Know fabric</h3><p>An EfficientNet model trained on 3,354 factory phone photos names the fabric.</p></div>
+      <div class="box step"><h3>Bin it</h3><p>One line in Bangla: বিন ১ → আরএফডি · সাদা · গ্রেড A. Unsure? A person checks.</p></div>
+      <div class="box step"><h3>Prove it</h3><p>Every bundle lands in a ledger, and each batch gets a passport with a QR code.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh"><div><h2>One AI layer for the whole ঝুট chain</h2><div class="bnh">পুরো ঝুট চেইনের জন্য একটি এআই স্তর</div></div></div>
+    <div class="eco">
+      <div class="box node"><span class="chip">Factory</span><h3>Cutting floor</h3><p>Waste data for sustainability reports to EU buyers.</p></div>
+      <div class="box node" style="background:var(--butter)"><span class="chip">Paying customer</span><h3>Jhut yard</h3><p>Sorts faster, sells by grade, keeps records.</p></div>
+      <div class="box node"><span class="chip">Buyer</span><h3>Recycler / mill</h3><p>Buys verified batches instead of guessing.</p></div>
+      <div class="box node" style="background:var(--pine)"><span class="chip">Brand</span><h3>EU brand</h3><p>Gets traceable recycled content for ESPR and the Digital Product Passport.</p></div>
+    </div>
+    <p class="small" style="margin-top:14px">Existing tools either trace waste without sorting it, or sort it with near-infrared machines priced for big plants. Jhut AI does both, on a phone, in Bangla.</p>
+  </section>
+
+  <section>
+    <div class="sh"><div><h2>What it changes</h2><div class="bnh">যা বদলায়</div></div><a class="btn alt" href="#impact">Impact dashboard →</a></div>
+    <div class="g4">
+      <div class="box kpi k3"><span>Price per kg for white cotton</span><b>up to 2.5×</b></div>
+      <div class="box kpi k4"><span>Cotton kept in local recycling</span><b>more, measured</b></div>
+      <div class="box kpi k2"><span>Sorters, mostly women</span><b>clear Bangla steps</b></div>
+      <div class="box kpi k5"><span>Every batch</span><b>traceable</b></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SCAN ================= -->
+<div class="view" id="v-scan">
+  <div class="sh"><div><h2>Scan station</h2><div class="bnh">স্ক্যান স্টেশন</div></div><span class="small" id="scanHint">Start the camera, or tap a sample scrap</span></div>
+  <div class="scan">
+    <div class="box pad">
+      <div class="cam" id="cam">
+        <video id="video" playsinline muted></video>
+        <canvas id="camc" width="480" height="480"></canvas>
+        <canvas id="overlay" width="480" height="480"></canvas>
+        <div class="sweep"></div>
+        <span class="chip lab" id="camLab">Sorting table camera</span>
+        <span class="scale" id="scale">0.00 kg</span>
+      </div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn green" id="camBtn" type="button">Start live camera</button>
+        <label class="btn alt">Upload photo<input type="file" id="file" accept="image/*" hidden></label>
+        <button class="btn" id="demoBtn" type="button">Run demo batch</button>
+      </div>
+      <div class="tray" id="tray"></div>
+      <p class="note" style="margin:10px 0 0">The tray scraps are drawings for the demo and use preset predictions. Camera and uploaded photos go through the real model when it is loaded.</p>
+    </div>
+    <div class="box pad" aria-live="polite">
+      <div class="pipe" id="pipe"><span>Capture</span><span>Find scrap</span><span>Colour</span><span>Fabric model</span><span>Grade &amp; bin</span><span>Ledger</span></div>
+      <div class="empty" id="empty"><h3 style="font-size:26px;color:var(--ink)">Waiting for a scrap</h3><div class="bnh" style="margin-top:6px">একটি টুকরা ক্যামেরার নিচে রাখুন</div></div>
+      <div id="res" hidden>
+        <div class="verdict" id="verdict"><div class="num" id="vNum">১</div><div><div class="vbn" id="vBn"></div><div class="ven" id="vEn"></div></div></div>
+        <div class="tiles">
+          <div class="tile"><h3>Fabric type <span class="chip" id="mode">model</span></h3><div class="big" id="fab"></div><div id="fabBars"></div><div class="note" id="fibre"></div></div>
+          <div class="tile"><h3>Colour <span class="chip">live pixel analysis</span></h3><div class="row"><div class="sw" id="sw"></div><div class="big" id="col"></div></div><div id="colBars"></div></div>
+          <div class="tile"><h3>Grade</h3><div class="big" id="grade"></div><div class="small" id="purity"></div></div>
+          <div class="tile"><h3>Value</h3><div class="big" id="val"></div><div class="small" id="valCmp"></div></div>
+        </div>
+        <div class="flag" id="flag" hidden><b>Check manually · নিজে যাচাই করুন</b><br><span class="small">The model is less than 60% sure, so this scrap goes to a person instead of being auto-binned.</span></div>
+        <div class="why" id="why"></div>
+        <div class="row" style="margin-top:14px;font-size:15px">Wrong fabric? <select id="fixSel" aria-label="Correct the fabric"></select><span class="small" id="fixMsg"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= BATCH ================= -->
+<div class="view" id="v-batch">
+  <div class="sh"><div><h2>Today's batch</h2><div class="bnh">আজকের ব্যাচ</div></div><div class="row"><button class="btn alt" id="clearBtn" type="button">Start new batch</button><button class="btn" id="issueBtn" type="button">Issue Batch Passport</button></div></div>
+  <div class="g4">
+    <div class="box kpi"><span>Bundles scanned</span><b id="kN">0</b></div>
+    <div class="box kpi k2"><span>Weight sorted</span><b id="kKg">0 kg</b></div>
+    <div class="box kpi k3"><span>Extra income vs selling mixed</span><b id="kUp">৳0</b></div>
+    <div class="box kpi k4"><span>CO₂ avoided*</span><b id="kCo">0 kg</b></div>
+  </div>
+  <section style="margin-top:24px">
+    <div class="g2">
+      <div class="box pad"><h3 style="font-size:22px;margin-bottom:10px">Weight by bin</h3><div id="binBars"></div></div>
+      <div class="box pad"><h3 style="font-size:22px;margin-bottom:10px">Daily summary for the trader</h3><div class="summary" id="sumBn">এখনও কোনো ডেটা নেই।</div><p class="small" style="margin-top:10px" id="sumEn"></p><button class="btn alt" id="copySum" type="button">Copy Bangla summary</button><p class="note" style="margin-top:8px">Numbers are calculated by code, so the summary cannot invent figures. Sharing by WhatsApp is the planned delivery channel.</p></div>
+    </div>
+  </section>
+  <section style="margin-top:24px">
+    <div class="box tablebox"><table><thead><tr><th></th><th>Fabric</th><th>Colour</th><th>Grade</th><th>Bin</th><th class="r">kg</th><th class="r">৳</th><th>Checked by</th></tr></thead><tbody id="ledger"></tbody></table></div>
+    <p class="note" id="factorNote"></p>
+  </section>
+  <section id="passportBox" hidden>
+    <div class="sh"><div><h2>Batch Passport</h2><div class="bnh">ব্যাচ পাসপোর্ট</div></div><span class="chip ok">Aligned with the EU Digital Product Passport idea</span></div>
+    <div class="pass">
+      <div><h3 style="font-size:26px" id="pId"></h3><dl id="pDl"></dl><div id="pComp" style="margin-top:14px"></div>
+        <div class="row" style="margin-top:16px"><a class="btn" id="pOpen" href="#" target="_blank" rel="noopener">Open passport page</a><button class="btn alt" id="pCopy" type="button">Copy link</button><button class="btn alt" id="pList" type="button">List this lot on the marketplace</button></div></div>
+      <div class="qr"><div class="q" id="qr"></div><div class="small" style="margin-top:8px">Scan with any phone to open this batch's record</div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= MARKET ================= -->
+<div class="view" id="v-market">
+  <div class="sh"><div><h2>Jhut marketplace</h2><div class="bnh">ঝুট মার্কেটপ্লেস</div></div><span class="chip warn">Sample listings for the demo</span></div>
+  <p class="lead">Sorted lots with a passport are listed for recyclers and spinning mills. Jhut AI suggests a fair price from the grade mix and takes a small commission on each sale.</p>
+  <div class="g3" id="lots"></div>
+  <section>
+    <div class="g2">
+      <div class="box pad"><h3 style="font-size:22px">Price signal: white cotton vs mixed</h3><p class="small">Illustrative trend for the demo. In the product this comes from completed marketplace sales.</p><div class="fig"><svg id="trend" role="img" aria-label="Illustrative price trend"></svg></div></div>
+      <div class="box pad"><h3 style="font-size:22px;margin-bottom:10px">How the suggested price works</h3>
+        <ol class="list"><li>Start from the bin's base price per kg.</li><li>Grade B lots get 85% of base, grade C sells as mixed.</li><li>Multiply by the recent market signal for that bin.</li><li>Passport-verified lots carry a trust premium for buyers who need traceable recycled content.</li></ol>
+        <div class="summary" style="margin-top:14px;font-size:16px" id="advice"></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= IMPACT ================= -->
+<div class="view" id="v-impact">
+  <div class="sh"><div><h2>Impact</h2><div class="bnh">প্রভাব</div></div><span class="chip" id="factorChip"></span></div>
+  <div class="g4">
+    <div class="box kpi"><span>All scans on this device</span><b id="iN">0</b></div>
+    <div class="box kpi k2"><span>Kg sorted</span><b id="iKg">0</b></div>
+    <div class="box kpi k4"><span>CO₂ avoided*</span><b id="iCo">0 kg</b></div>
+    <div class="box kpi k5"><span>Water saved*</span><b id="iW">0 L</b></div>
+  </div>
+  <section>
+    <div class="sh"><div><h2>One yard, one year</h2><div class="bnh">একটি ইয়ার্ড, এক বছর</div></div></div>
+    <div class="g2">
+      <div class="box pad">
+        <div class="g2" style="gap:14px">
+          <label class="f">Kg sorted per day<input type="number" id="yKg" value="300" min="0" step="10"></label>
+          <label class="f">Working days per year<input type="number" id="yDays" value="300" min="0" step="5"></label>
+          <label class="f">Share moved to a sorted grade (%)<input type="number" id="yShare" value="35" min="0" max="100" step="5"></label>
+          <label class="f">Average sorted price (৳/kg)<input type="number" id="yPrice" value="55" min="0" step="1"></label>
+        </div>
+        <p class="note" style="margin-top:12px">Starts from the mixed price of ৳29/kg. Defaults are assumptions to validate in the pilot.</p>
+      </div>
+      <div class="box pad" style="background:var(--pine)">
+        <div class="g2" style="gap:14px">
+          <div><span class="small">Extra income per year</span><div class="big" id="yInc">৳0</div></div>
+          <div><span class="small">Cotton kept local</span><div class="big" id="yT">0 t</div></div>
+          <div><span class="small">CO₂ avoided*</span><div class="big" id="yCo">0 t</div></div>
+          <div><span class="small">Water saved*</span><div class="big" id="yW">0 L</div></div>
+        </div>
+        <p class="small" style="margin-top:14px" id="yScale"></p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="sh"><div><h2>People</h2><div class="bnh">মানুষ</div></div></div>
+    <div class="g3">
+      <div class="box pad"><h3 style="font-size:21px;margin-bottom:6px">Sorters</h3><p class="small">About 70% are women, judged only by eye today. Jhut AI gives one-line Bangla instructions, less rework, and a path to supervisor and quality roles.</p></div>
+      <div class="box pad"><h3 style="font-size:21px;margin-bottom:6px">Traders</h3><p class="small">Sell by grade instead of by the sack. A daily Bangla summary shows what was sorted and what it is worth.</p></div>
+      <div class="box pad"><h3 style="font-size:21px;margin-bottom:6px">The country</h3><p class="small">Bangladesh imports cotton fibre for its mills while usable cotton leaves as cheap waste. Sorted, verified ঝুট can feed local recycling.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= BUSINESS ================= -->
+<div class="view" id="v-business">
+  <div class="sh"><div><h2>The business</h2><div class="bnh">ব্যবসা</div></div><span class="chip warn">Prices proposed, to validate in pilots</span></div>
+  <p class="lead">Yards pay because sorting pays them back many times over. Buyers pay because verified grades remove risk. Every scan makes the model and the market data better.</p>
+  <div class="g3">
+    <div class="box tier"><span class="chip">For a first yard</span><h3 style="font-size:24px">Pilot</h3><div class="amt">Free</div><span class="small">4 weeks</span><ul><li>1 station: app + light box</li><li>Training for sorters</li><li>We measure price uplift and speed</li></ul></div>
+    <div class="box tier hl"><span class="chip dark">Main plan</span><h3 style="font-size:24px">Station</h3><div class="amt">৳4,000<span style="font-size:18px">/month</span></div><span class="small">per sorting station</span><ul><li>Unlimited scans, Bangla app</li><li>Batch ledger + daily summary</li><li>Model updates from every correction</li></ul></div>
+    <div class="box tier"><span class="chip">Buyers and factories</span><h3 style="font-size:24px">Passport + market</h3><div class="amt">৳50<span style="font-size:18px">/passport</span></div><span class="small">plus 2% marketplace commission</span><ul><li>Verified batch composition</li><li>Waste reports for brand audits</li><li>Later: anonymised waste data for brands</li></ul></div>
+  </div>
+  <section>
+    <div class="sh"><div><h2>Does it pay for the yard?</h2><div class="bnh">ইয়ার্ডের কি লাভ হয়?</div></div></div>
+    <div class="g2">
+      <div class="box pad">
+        <div class="g2" style="gap:14px">
+          <label class="f">Kg sorted per day<input type="number" id="rKg" value="300" min="0" step="10"></label>
+          <label class="f">Share moved to a sorted grade (%)<input type="number" id="rShare" value="35" min="0" max="100" step="5"></label>
+          <label class="f">Average sorted price (৳/kg)<input type="number" id="rPrice" value="55" min="0" step="1"></label>
+          <label class="f">Stations<input type="number" id="rSt" value="1" min="1" step="1"></label>
+        </div>
+      </div>
+      <div class="box pad" style="background:var(--butter)">
+        <span class="small">Extra income per month (25 working days)</span><div class="big" id="rInc" style="font-size:34px">৳0</div>
+        <span class="small">Jhut AI cost per month</span><div class="big" id="rCost">৳0</div>
+        <span class="small">Return on every taka spent</span><div class="big" id="rRoi">0×</div>
+        <p class="small" style="margin-top:10px" id="rPay"></p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="sh"><div><h2>Why we win</h2><div class="bnh">কেন আমরা এগিয়ে</div></div></div>
+    <div class="box tablebox"><table class="cmp"><thead><tr><th></th><th>Sorts by fabric + colour</th><th>Traceable records</th><th>Affordable for informal yards</th><th>Bangla, works offline</th></tr></thead><tbody>
+      <tr><td>Hand sorting by eye</td><td class="no">Slow, inconsistent</td><td class="no">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><td>Digital waste tracing (e.g. Reverse Resources)</td><td class="no">No</td><td class="yes">Yes</td><td class="no">Built for brands</td><td class="no">No</td></tr>
+      <tr><td>Near-infrared sorting machines</td><td class="yes">Yes</td><td class="no">Partly</td><td class="no">Industrial price</td><td class="no">No</td></tr>
+      <tr><td><b>Jhut AI</b></td><td class="yes">Yes</td><td class="yes">Yes, passport</td><td class="yes">A phone + light box</td><td class="yes">Yes</td></tr>
+    </tbody></table></div>
+  </section>
+  <section>
+    <div class="sh"><div><h2>Go-to-market and scale</h2><div class="bnh">বাজারে যাওয়া ও বিস্তার</div></div></div>
+    <div class="road">
+      <div class="box"><div class="when">Month 1–2</div><h3 style="font-size:20px;margin:4px 0">Pilot</h3><p class="small">One yard, free. Measure price uplift, kg per worker, correction rate.</p></div>
+      <div class="box"><div class="when">Month 3–9</div><h3 style="font-size:20px;margin:4px 0">10 yards</h3><p class="small">Gazipur, Narayanganj, Mirpur clusters. Paid stations, first passports sold.</p></div>
+      <div class="box"><div class="when">Year 2</div><h3 style="font-size:20px;margin:4px 0">National + market</h3><p class="small">Marketplace live, factory partnerships, phase 2 near-infrared fibre check.</p></div>
+      <div class="box"><div class="when">Year 3</div><h3 style="font-size:20px;margin:4px 0">Abroad</h3><p class="small">India, Pakistan, Vietnam, Cambodia: same waste problem, same app, new language packs.</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="sh"><div><h2>Team Phantom Troupe</h2><div class="bnh">টিম ফ্যান্টম ট্রুপ</div></div></div>
+    <div class="team">
+      <div class="box person"><div class="av">A</div><b>Ayat Hossain Mridha</b><div class="small">Developer &amp; researcher</div></div>
+      <div class="box person"><div class="av">N</div><b>Nahiyan Noor</b><div class="small">Developer, app &amp; AI model</div></div>
+      <div class="box person"><div class="av">R</div><b>Rahat Hossain</b><div class="small">Researcher, market</div></div>
+      <div class="box person"><div class="av">S</div><b>Sazid Islam</b><div class="small">Researcher &amp; editor</div></div>
+      <div class="box person nrb"><div class="av">+</div><b>NRB collaborator</b><div class="small">Being confirmed</div></div>
+    </div>
+  </section>
+  <section>
+    <div class="ask">
+      <h2>What we are asking for</h2>
+      <div class="g3" style="gap:16px">
+        <div><b style="font-size:19px">A pilot yard</b><p style="color:#e3eee6;margin-top:4px">One jhut yard willing to run a free 4-week pilot with us.</p></div>
+        <div><b style="font-size:19px">Factory introductions</b><p style="color:#e3eee6;margin-top:4px">Two garment factories that want traceable waste data for their buyers.</p></div>
+        <div><b style="font-size:19px">Seed funding</b><p style="color:#e3eee6;margin-top:4px">To equip the first 10 stations and collect our own labelled scrap dataset.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= MODEL CARD ================= -->
+<div class="view" id="v-model">
+  <div class="sh"><div><h2>AI &amp; ethics</h2><div class="bnh">এআই ও নৈতিকতা</div></div><span class="chip" id="mcStatus"></span></div>
+  <h3 style="font-size:24px;margin-bottom:14px">Architecture: cheap model on every scrap, people when unsure</h3>
+  <div class="arch">
+    <div class="box"><h4>1 · Capture</h4>Phone camera over the sorting table, 1–2 frames a second. A detector finds the scrap against the table.</div>
+    <div class="box"><h4>2 · Colour</h4>Pixel analysis inside the scrap: colour name, colour purity, print detection.</div>
+    <div class="box"><h4>3 · Fabric</h4>EfficientNetB0 fine-tuned on factory phone photos. Runs inside the browser or phone, so it works offline.</div>
+    <div class="box"><h4>4 · Decide</h4>Rules turn fabric + colour + purity into a bin and grade. Under 60% confidence goes to a person.</div>
+    <div class="box t2"><h4>5 · Second opinion</h4><span class="chip warn">Planned</span> A vision LLM reviews only the low-confidence scraps, to keep costs low.</div>
+  </div>
+  <section>
+    <div class="g2">
+      <div class="box pad" id="metricsBox"></div>
+      <div class="box pad" id="cmBox"></div>
+    </div>
+  </section>
+  <section>
+    <div class="g2">
+      <div class="box pad">
+        <h3 style="font-size:22px;margin-bottom:10px">Training data</h3>
+        <table class="wrapt"><tbody>
+          <tr><td>Source</td><td>Kaggle "fabric classification" (Mobile-Captured Fabric Dataset)</td></tr>
+          <tr><td>Images</td><td>3,354 listed, captured in a real textile factory</td></tr>
+          <tr><td>Classes</td><td>canvas 575 · twill 575 · RFD 575 · fleece 575 · corduroy 571 · denim 483</td></tr>
+          <tr><td>Camera</td><td>Samsung Galaxy A34, 4000 × 3000</td></tr>
+          <tr><td>Variation</td><td>Lighting, angle, zoom 1–10×, front and back, flat and folded</td></tr>
+          <tr><td>Cleaning</td><td>Duplicates removed before the train / validation / test split</td></tr>
+          <tr><td>Licence</td><td>Listed as unknown, so used for research and this prototype</td></tr>
+        </tbody></table>
+        <p class="note" style="margin-top:10px">Knit fabrics are not in this dataset. Knit is planned as our own photographed class in phase 2.</p>
+      </div>
+      <div class="box pad" style="background:var(--pine)">
+        <h3 style="font-size:22px;margin-bottom:10px">Responsible AI</h3>
+        <ul class="list">
+          <li><b>No personal data.</b> The camera frames fabric only. Nothing leaves the phone to classify a scrap.</li>
+          <li><b>Humans decide when unsure.</b> Low-confidence scraps are flagged "check manually", never auto-binned.</li>
+          <li><b>Every decision can be overridden</b> with one tap, and corrections are counted on the passport.</li>
+          <li><b>The LLM never sees images or people,</b> only aggregated numbers, and code calculates every figure.</li>
+          <li><b>Bias checks:</b> accuracy is reported per class, so dark or light fabrics that fail more often are visible.</li>
+          <li><b>Honest limits:</b> a camera cannot confirm fibre blends. Phase 2 adds a low-cost near-infrared sensor.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="box">Jhut AI · Phantom Troupe · International AI Builders Congress 2026, ClimateSphere AI. Prototype: prices are indicative, the scale weight is simulated, marketplace listings are samples, and climate factors are placeholders until sourced. Data stays in this browser.</footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/model.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

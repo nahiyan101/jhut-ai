@@ -1,0 +1,111 @@
+{
+  "model": "EfficientNetB0 (ImageNet) fine-tuned",
+  "input_size": 224,
+  "dataset": "Kaggle fabricclassbd/fabric-classification (Mobile-Captured Fabric Dataset)",
+  "labels": [
+    "canvas",
+    "corduroy",
+    "denim",
+    "fleece",
+    "rfd",
+    "twill"
+  ],
+  "test_accuracy": 0.9766,
+  "per_class": {
+    "canvas": {
+      "precision": 0.9556,
+      "recall": 1.0,
+      "f1-score": 0.9773,
+      "support": 86.0
+    },
+    "corduroy": {
+      "precision": 1.0,
+      "recall": 0.9756,
+      "f1-score": 0.9877,
+      "support": 82.0
+    },
+    "denim": {
+      "precision": 1.0,
+      "recall": 0.9714,
+      "f1-score": 0.9855,
+      "support": 70.0
+    },
+    "fleece": {
+      "precision": 1.0,
+      "recall": 0.9551,
+      "f1-score": 0.977,
+      "support": 89.0
+    },
+    "rfd": {
+      "precision": 0.9286,
+      "recall": 1.0,
+      "f1-score": 0.963,
+      "support": 91.0
+    },
+    "twill": {
+      "precision": 0.9891,
+      "recall": 0.9579,
+      "f1-score": 0.9733,
+      "support": 95.0
+    }
+  },
+  "macro_f1": 0.9773,
+  "confusion_matrix": [
+    [
+      86,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      80,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      68,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      85,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      91,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      3,
+      91
+    ]
+  ],
+  "images_total": 3520,
+  "duplicates_removed": 106,
+  "split": {
+    "train": 2389,
+    "val": 512,
+    "test": 513
+  },
+  "trained_on": "2026-11-29"
+}
