@@ -254,7 +254,7 @@
 
   // ---------- model card ----------
   function renderModel() {
-    const m = J.model, st = m.status === 'live' ? `Model: live (${m.kind === 'tfjs' ? 'TF.js' : 'TFLite'})` : m.status === 'demo' ? (m.found ? 'Model: found, failed to load' : 'Model: demo mode') : 'Model: loading…';
+    const m = J.model, st = m.status === 'live' ? `Model: live (${m.kind === 'tfjs' ? 'TF.js' : 'LiteRT'})` : m.status === 'demo' ? (m.found ? 'Model: found, failed to load' : 'Model: demo mode') : 'Model: loading…';
     $('#modelChip').textContent = st; $('#modelChip').className = 'chip ' + (m.status === 'live' ? 'ok' : 'warn');
     $('#mcStatus').textContent = st; $('#mcStatus').className = $('#modelChip').className;
     const mt = m.metrics;
@@ -267,7 +267,7 @@
     $('#metricsBox').innerHTML = `<h3 style="font-size:22px;margin-bottom:8px">Accuracy on unseen test images</h3>
       <div class="row" style="gap:24px"><div><span class="small">Test accuracy</span><div class="big" style="font-size:48px">${(mt.test_accuracy * 100).toFixed(1)}%</div></div><div><span class="small">Macro F1</span><div class="big" style="font-size:32px">${(mt.macro_f1 * 100).toFixed(1)}%</div></div></div>
       <p class="small">${esc(mt.model)} · ${mt.split ? `train ${mt.split.train} / val ${mt.split.val} / test ${mt.split.test}` : ''} · ${mt.duplicates_removed ?? 0} duplicates removed · trained ${esc(mt.trained_on || '')}</p>
-      <table><thead><tr><th>Class</th><th class="r">Precision</th><th class="r">Recall</th><th class="r">F1</th><th class="r">Test images</th></tr></thead><tbody>${L.map(l => { const r = pc[l] || {}; return `<tr><td>${esc(FAB[l] ? FAB[l].en : l)}</td><td class="r">${((r.precision || 0) * 100).toFixed(1)}%</td><td class="r">${((r.recall || 0) * 100).toFixed(1)}%</td><td class="r">${((r['f1-score'] || 0) * 100).toFixed(1)}%</td><td class="r">${r.support || 0}</td></tr>`; }).join('')}</tbody></table>
+      <div class="scroll"><table><thead><tr><th>Class</th><th class="r">Precision</th><th class="r">Recall</th><th class="r">F1</th><th class="r">Test images</th></tr></thead><tbody>${L.map(l => { const r = pc[l] || {}; return `<tr><td>${esc(FAB[l] ? FAB[l].en : l)}</td><td class="r">${((r.precision || 0) * 100).toFixed(1)}%</td><td class="r">${((r.recall || 0) * 100).toFixed(1)}%</td><td class="r">${((r['f1-score'] || 0) * 100).toFixed(1)}%</td><td class="r">${r.support || 0}</td></tr>`; }).join('')}</tbody></table></div>
       <p class="small" style="margin-top:10px"><b>Where it goes wrong:</b> most mistakes are other fabrics labelled RFD. RFD is the highest-value bin, so the colour check and the under-60% "check manually" rule both apply before a scrap is binned. Test images come from the same factory dataset; validation on real jhut-yard scraps is next.</p>`;
     const cm = mt.confusion_matrix, mx = Math.max(1, ...cm.flat()), n = L.length;
     let cells = `<div class="h"></div>` + L.map(l => `<div class="h">${esc((FAB[l] ? FAB[l].en : l).split(' ')[0])}</div>`).join('');

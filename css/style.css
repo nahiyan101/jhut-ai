@@ -121,7 +121,7 @@ section{margin-top:clamp(40px,6vw,72px)}
 /* batch / tables */
 .kpi{padding:16px}
 .kpi span{font-size:14px;color:var(--mute)}
-.kpi b{display:block;font:800 clamp(24px,2.8vw,34px)/1.1 Fraunces,serif;white-space:nowrap}
+.kpi b{display:block;font:800 clamp(21px,2.3vw,30px)/1.15 Fraunces,serif;text-wrap:balance;overflow-wrap:anywhere}
 .k2{background:var(--butter)}.k3{background:var(--amber)}.k4{background:var(--pine)}.k5{background:var(--clay)}
 .tablebox{padding:6px 16px 12px;overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:15px}
