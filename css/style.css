@@ -161,7 +161,7 @@ td img{width:34px;height:34px;border:2px solid var(--ink);border-radius:8px;disp
 .road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .road .box{padding:16px}
 .road .when{font:800 15px Fraunces,serif;color:var(--forest)}
-.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .person{padding:16px;text-align:center}
 .person .av{width:64px;height:64px;border:2px solid var(--ink);border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font:800 24px Fraunces,serif;background:var(--pine)}
 .person.nrb .av{background:var(--butter);border-style:dashed}
